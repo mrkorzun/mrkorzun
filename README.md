@@ -1,25 +1,56 @@
-# 💫 About Me:
-- 💻 **I’m currently working on:** Mastering Full-Stack development and optimizing web performance (LCP, asset delivery, responsive layouts).
-- 📚 **I’m currently learning:** Advanced JavaScript frameworks, modern CSS architectures, and cloud infrastructure (AWS).
-- 👥 **I’m looking to collaborate on:** Open-source web projects, automation bots, and scalable web services.
-- 🛠 **Ask me about:** Python scripting, responsive front-end development, and Vite-based workflows.
-- ⚡ **Fun fact:** I have a "debug mode" in my brain — I can spend hours hunting down a single bug and actually enjoy the process!
+# Hi, I'm Mario 👋
+ 
+Full-stack developer, based in Dubai 🇦🇪
+ 
+## 💫 About Me
+ 
+- 💻 **Currently working on:** React, Next.js, and TypeScript projects.
+- 📚 **Currently learning:** C, Python, and computer science fundamentals.
+- 🧭 **How I learn:** Step by step — I don't move on until I understand *why* it works.
+- 🧩 **Practice:** Codewars katas and small projects built from scratch.
+- ⚡ **Fun fact:** I have a "debug mode" in my brain — I can spend hours hunting down a single bug and actually enjoy it.
+
 
 ---
 
-### 🛠 Tech Stack & Tools
+## 🛠 Tech Stack & Tools
+ 
+<table>
+  <tr>
+    <td><b>💬 Programming Languages</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C"/>
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+    </td>
+  </tr>
+  <tr>
+    <td><b>🧩 Frameworks & Runtimes</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
+      <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js"/>
+      <img src="https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
+    </td>
+  </tr>
+  <tr>
+  <tr>
+  <tr>
+    <td><b>🧰 Tools</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+      <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code"/>
+      <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma"/>
+    </td>
+  </tr>
+  <tr>
+    <td><b>☁️ Deployment</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel"/>
+    </td>
+  </tr>
+</table>
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-<br>
-![Vite](https://img.shields.io/badge/Vite-B73BFE?style=flat-square&logo=vite&logoColor=FFD62E)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?logo=vercel&logoColor=white)
 
 
 ---
