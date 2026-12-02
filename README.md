@@ -1,12 +1,16 @@
 # Hi, I'm Mario 👋
  
-Full-stack developer, based in Dubai 🇦🇪
- 
 ## 💫 About Me
- 
-- 💻 **Currently working on:** React, Next.js, and TypeScript projects.
-- 📚 **Currently learning:** C, Python, and computer science fundamentals.
-- 🧭 **How I learn:** Step by step — I don't move on until I understand *why* it works.
+
+I'm a full-stack developer based in Dubai. I build responsive websites and web
+apps with JavaScript, TypeScript and React, and Telegram bots with Python.
+
+- 💻 **Currently working on:** React, Next.js and TypeScript projects.
+- 📚 **Currently learning:** C, Python and computer science fundamentals.
+- 🚀 **What you'll find here:** landing pages built from Figma designs, React
+  apps, REST API projects and Telegram bots with AI integrations.
+- 🧭 **How I work:** step by step. I don't move on until I understand *why*
+  something works.
 - 🧩 **Practice:** Codewars katas and small projects built from scratch.
 - ⚡ **Fun fact:** I have a "debug mode" in my brain — I can spend hours hunting down a single bug and actually enjoy it.
 
